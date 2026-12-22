@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitesh Sharma — Video Editor, Graphic Designer & Social Media Manager</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--line:#262626;--text:#f4f4f0;--mut:#8f8f8a;--ac:#d4ff3f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img,video{max-width:100%;display:block}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+.w{width:min(1200px,92%);margin:auto}h1,h2,.d{font-family:'Space Grotesk',sans-serif;letter-spacing:-.03em;line-height:1.02}h1{font-size:clamp(44px,7.5vw,100px)}h2{font-size:clamp(32px,5vw,54px);margin-bottom:32px}
+.mono{font:13px 'JetBrains Mono',monospace;color:var(--mut)}section{padding:90px 0 0;scroll-margin-top:40px}
+nav{position:fixed;inset:0 0 auto;z-index:9;background:#0a0a0ad9;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav .w{height:68px;display:flex;justify-content:space-between;align-items:center}nav .l{display:flex;gap:26px;color:var(--mut);font-size:14px}nav b{color:var(--ac)}
+.btn{display:inline-block;padding:12px 22px;border:1px solid var(--line);border-radius:99px;font-weight:600;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:var(--text)}.a{background:var(--ac);color:#0a0a0a;border-color:var(--ac)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;min-height:100vh;padding-top:90px}.hero p{color:var(--mut);max-width:540px;margin:24px 0 30px;font-size:18px}.o{color:transparent;-webkit-text-stroke:1.5px var(--text)}em{font-style:normal;color:var(--ac)}
+.rec:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff3b3b;margin-right:10px;animation:bl 1.2s infinite}@keyframes bl{50%{opacity:.2}}
+.phone{justify-self:center;width:min(300px,80vw);aspect-ratio:9/16;border:6px solid #222;border-radius:34px;overflow:hidden;box-shadow:0 40px 80px #000}.phone video{width:100%;height:100%;object-fit:cover}
+.tl{position:relative;border-block:1px solid var(--line);padding:12px 0}.tr{display:flex;gap:4px;height:20px;margin:6px 0}.tr i{border-radius:4px;background:#d4ff3f55}.tr+.tr i{background:#3fd0ff44}.head{position:absolute;top:0;bottom:0;width:2px;background:#ff3b3b;animation:ph 12s linear infinite}@keyframes ph{from{left:0}to{left:100%}}
+.mq{overflow:hidden;background:var(--ac);color:#0a0a0a;margin-top:50px;padding:14px 0;white-space:nowrap}.mq div{display:inline-block;animation:mq 30s linear infinite;font:700 22px 'Space Grotesk',sans-serif}@keyframes mq{to{transform:translateX(-50%)}}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.f button{border:1px solid var(--line);border-radius:99px;padding:7px 16px}.f .on{background:var(--ac);color:#000}
+.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:.25s}.c:hover{border-color:var(--ac);transform:translateY(-5px)}.c p{color:var(--mut);font-size:14px}
+.v{padding:0;overflow:hidden;text-align:left;position:relative}.v video{width:100%;aspect-ratio:9/16;object-fit:cover}.v div{padding:14px 18px}.v span{position:absolute;top:12px;right:12px;background:#000b;color:var(--ac);width:42px;height:42px;border-radius:50%;display:grid;place-items:center}
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:50px;align-items:center}.about img{border-radius:18px;width:100%}.about p{color:var(--mut);margin-bottom:16px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
+.cl{display:flex;gap:16px;align-items:center}.logo{width:64px;height:64px;flex:none;border-radius:50%;background:#000;border:1px solid var(--line);display:grid;place-items:center;font:700 20px 'Space Grotesk';color:var(--ac);overflow:hidden}
+.big{font-size:clamp(44px,8vw,96px)}form{display:grid;gap:12px;max-width:560px;margin-top:30px}input,textarea{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 90px}.wa{position:fixed;right:18px;bottom:18px;z-index:8}
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#000d;overflow:hidden;overscroll-behavior:contain;touch-action:none;cursor:zoom-out;opacity:0;transition:opacity .25s}
+dialog[open]{display:grid;grid-template:100%/100%;place-items:center}dialog::backdrop{background:transparent}dialog.show{opacity:1}
+dialog video,dialog img{max-width:86vw;max-height:90vh;max-height:90dvh;border-radius:14px;cursor:auto;transform:scale(.92);transition:transform .25s}dialog.show video,dialog.show img{transform:none}
+dialog video{width:min(86vw,50vh);width:min(86vw,50.6dvh);aspect-ratio:9/16;object-fit:contain;background:#000}dialog [hidden]{display:none}
+.lock,.lock body{overflow:hidden}
+@media(max-width:760px){.hero,.about{grid-template-columns:1fr}nav .l{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.tl{border:1px solid var(--line);border-radius:18px;background:#111;padding:18px 20px}.tc{display:flex;justify-content:space-between}.track{position:relative}.head{background:#ff3b3b}
+.tr{height:32px}.tr i{background:#b8dc39}.tr i:nth-child(even){background:#7d942c}.tr+.tr i{background:repeating-linear-gradient(90deg,#3598b5 0 2px,#17485a 2px 6px)}
+.mq{background:none;color:var(--text);border-block:1px solid var(--line);padding:24px 0}.mq em{margin:0 30px}
+#contact{text-align:center}#contact>p{color:var(--mut);margin:20px auto;max-width:540px}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:24px 0}.det{border:1px solid #d4ff3f55;border-radius:16px;background:#111;padding:16px 22px;text-align:left}.det small{display:block;color:var(--ac);font:13px 'JetBrains Mono',monospace}.det b{overflow-wrap:anywhere}
+form{max-width:800px;margin:40px auto 0;grid-template-columns:1fr 1fr}textarea,form .btn{grid-column:1/-1}select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}input{min-width:0}
+.menu{display:none;font-size:24px}
+@media(max-width:760px){nav .menu{display:block}nav .btn{display:none}nav .l.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#0a0a0a;padding:20px 4%}form{grid-template-columns:1fr}.tc span:nth-child(even){display:none}}
+.wa{width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:24px}
+</style></head><body>
+<nav><div class="w"><a class="d" href="#top">Nitesh<b>.</b></a><div class="l"><a href="#work">Work</a><a href="#posters">Posters</a><a href="#about">About</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#contact">Contact</a></div><a class="btn a" href="#contact">Hire me</a><button class="menu" aria-label="Menu" onclick="document.querySelector('.l').classList.toggle('open')">☰</button></div></nav>
+<header class="w hero" id="top"><div><div class="mono rec">Video editor, graphic designer, social media manager · 2 years</div>
+<h1>Turning ideas<br>into <em>visual</em><br><span class="o">experiences.</span></h1>
+<p>I'm Nitesh Sharma, a creative video editor, graphic designer and social media manager passionate about creating engaging visuals, impactful content and powerful digital experiences.</p>
+<a class="btn a" href="#work">See my work</a> <a class="btn" href="#contact">Contact me</a></div>
+<div class="phone"><video src="m/showreel.mp4" poster="m/v1.jpg" autoplay muted loop playsinline preload="auto" onclick="this.muted=!this.muted;this.play()" title="Tap for sound" style="cursor:pointer"></video></div></header>
+<div class="w tl" aria-hidden="true"><div class="tc mono"><span>00:00:00:00</span><span>00:00:15:00</span><span>00:00:30:00</span><span>00:00:45:00</span><span>00:01:00:00</span></div><div class="track"><div class="tr"><i style="flex:4"></i><i style="flex:3"></i><i style="flex:3"></i><i style="flex:3"></i><i style="flex:3"></i><i style="flex:2"></i><i style="flex:2"></i><i style="flex:4"></i><i style="flex:3"></i><i style="flex:5"></i><i style="flex:3"></i><i style="flex:4"></i><i style="flex:2"></i><i style="flex:3"></i></div><div class="tr"><i style="flex:3"></i><i style="flex:5"></i><i style="flex:2"></i><i style="flex:4"></i><i style="flex:6"></i><i style="flex:5"></i></div><div class="head"></div></div></div>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+<section class="w" id="work"><h2>Things I've cut.</h2><div class="f" id="f"></div><div class="g" id="vg"></div></section>
+<section class="w" id="posters"><h2>Poster design.</h2><div class="g"><a class="c v" href="m/p1.jpg" target="_blank"><img src="m/p1.jpg" alt="Lord of the Drinks snack poster"></a><a class="c v" href="m/p2.jpg" target="_blank"><img src="m/p2.jpg" alt="Lord of the Drinks pizza poster"></a><a class="c v" href="m/p3.jpg" target="_blank"><img src="m/p3.jpg" loading="lazy" alt="Lord of the Drinks status poster"></a><a class="c v" href="m/p4.jpg" target="_blank"><img src="m/p4.jpg" loading="lazy" alt="Lord of the Drinks watermelon cooler poster"></a><a class="c v" href="m/p5.jpg" target="_blank"><img src="m/p5.jpg" loading="lazy" alt="Lord of the Drinks guess the drink poster"></a><a class="c v" href="m/p6.jpg" target="_blank"><img src="m/p6.jpg" loading="lazy" alt="Lord of the Drinks kebab poster"></a><a class="c v" href="m/p7.jpg" target="_blank"><img src="m/p7.jpg" loading="lazy" alt="Lord of the Drinks grilled fish poster"></a></div></section>
+<section class="w about" id="about"><img src="m/me.jpg" alt="Nitesh Sharma"><div><h2>Editor. Designer. Storyteller.</h2>
+<p>I'm a creative professional with 2 years of experience in video editing, graphic design and social media management.</p>
+<p>I bring creativity, sharp editing, visual storytelling and a strong design sense to social media content for brands and businesses.</p>
+<div class="chips"><span>Premiere Pro</span><span>Photoshop</span><span>Canva</span><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div></div></section>
+<section class="w" id="services"><h2>What I can do for you.</h2><div class="g" id="sg"></div></section>
+<section class="w" id="clients"><h2>Brands I've worked with.</h2><div class="g" id="cg"></div></section>
+<section class="w" id="contact"><h2 class="big">Got footage?<br><em>Let's talk.</em></h2><p>Send me your project details on WhatsApp or email.</p>
+<div class="row"><a class="det" href="tel:+919694746592" target="_blank" rel="noopener"><small>Phone / WhatsApp</small><b>+91 96947 46592</b></a><a class="det" href="mailto:nsdesigner028@gmail.com" target="_blank" rel="noopener"><small>Email</small><b>nsdesigner028@gmail.com</b></a><a class="det" href="https://www.instagram.com/nsedits.28/" target="_blank" rel="noopener"><small>Instagram</small><b>@nsedits.28</b></a></div>
+<div class="row"><a class="btn a" href="https://wa.me/919694746592" target="_blank" rel="noopener">💬 WhatsApp me</a><a class="btn" href="mailto:nsdesigner028@gmail.com">✉️ Email me</a></div>
+<form id="q"><input id="n" placeholder="Your name" required><select id="t" required aria-label="What do you need?"><option value="">What do you need?</option><option>Video editing</option><option>Reels editing</option><option>Graphic design</option><option>Social media management</option><option>Brand content</option></select><textarea id="m" rows="4" placeholder="Tell me about your project (number of videos, deadline, budget)" required></textarea><button class="btn a">Send on WhatsApp →</button></form>
+<div class="row"><a class="btn" href="https://www.instagram.com/nsedits.28/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn" href="https://wa.me/919694746592" target="_blank" rel="noopener">WhatsApp ↗</a><a class="btn" href="mailto:nsdesigner028@gmail.com">Email ↗</a></div></section>
+<footer><div class="w mono">© 2026 Nitesh Sharma · Video Editor, Graphic Designer &amp; Social Media Manager</div></footer>
+<a class="wa" href="https://wa.me/919694746592" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<dialog id="dl" aria-label="Preview"><video id="pl" controls playsinline hidden></video><img id="im" alt="" hidden></dialog>
+<script>
+document.querySelectorAll('.l a').forEach(a=>a.onclick=()=>a.parentNode.classList.remove('open'));
+const $=id=>document.getElementById(id);
+const V=[['Lord of the Drinks','Food'],['Dusk Ranchi','Food'],['Visaggio','Beauty'],['Celestial Trader','Finance'],['Wealth Wisdom','Finance'],['The Sky Yard','Launch'],['Dusk Ranchi','Food'],['Lord of the Drinks','Food']];
+$('vg').innerHTML=V.map(([t,c],i)=>`<button class="c v" data-c="${c}" data-i="${i+1}"><video src="m/v${i+1}.mp4" poster="m/v${i+1}.jpg" muted loop playsinline preload="none"></video><span>▶</span><div><b>${t}</b><p>${c} reel</p></div></button>`).join('');
+document.querySelectorAll('#vg button').forEach(b=>{const v=b.querySelector('video');b.onmouseenter=()=>v.play().catch(()=>{});b.onmouseleave=()=>v.pause();b.onclick=()=>{v.pause();show(v.getAttribute('src'))}});
+const dl=$('dl'),pl=$('pl'),im=$('im'),reel=document.querySelector('.phone video');let timer;
+function show(src,alt){clearTimeout(timer);const isV=src.endsWith('.mp4');pl.hidden=!isV;im.hidden=isV;reel.pause();
+if(isV){pl.src=src}else{im.src=src;im.alt=alt}
+document.documentElement.classList.add('lock');if(!dl.open)dl.showModal();dl.offsetWidth;dl.classList.add('show');if(isV)pl.play().catch(()=>{})}
+function shut(){pl.pause();dl.classList.remove('show');timer=setTimeout(()=>dl.close(),250)}
+dl.onclick=e=>{if(e.target===dl)shut()};dl.oncancel=e=>{e.preventDefault();shut()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dl.open){e.preventDefault();shut()}});
+dl.onclose=()=>{pl.pause();pl.removeAttribute('src');pl.load();document.documentElement.classList.remove('lock');reel.play().catch(()=>{})};
+pl.onclick=e=>e.preventDefault();
+document.querySelectorAll('#posters a').forEach(a=>{a.removeAttribute('target');a.onclick=e=>{e.preventDefault();show(a.getAttribute('href'),a.querySelector('img').alt)}});
+['All','Food','Beauty','Finance','Launch'].forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{[...$('f').children].forEach(x=>x.className=x==b?'on':'');document.querySelectorAll('#vg button').forEach(x=>x.hidden=c!='All'&&x.dataset.c!=c)};$('f').append(b)});
+$('mq').innerHTML=['Video Editing','Reels','Graphic Design','Posters','Social Media','Brand Content'].map(x=>x+'<em>✦</em>').join('').repeat(6);
+$('sg').innerHTML=[['🎬','Professional video editing','Clean cuts, pacing, sound and text.'],['📱','Social media reels editing','Vertical edits made for the feed.'],['🎨','Graphic design','Visuals that match your brand.'],['🖼️','Instagram post and poster design','Posts, offers and announcements.'],['📊','Social media management','Planning, posting and page upkeep.'],['✨','Brand content creation','Content built around your business.'],['🎞️','Creative visual storytelling','Ideas shaped into a clear story.']].map(([i,t,d])=>`<div class="c">${i}<h3>${t}</h3><p>${d}</p></div>`).join('');
+$('cg').innerHTML=[['Lord of the Drinks Jabli','lordofthedrinksjabli','<img src="m/lod.jpg" alt="">'],['Dusk Ranchi','dusk_ranchi','DR'],['Visaggio','visaggio.in','V'],['Celestial Trader','celestial.trad3r','CT'],['Wealth Wisdom','wealthwisdomin','WW'],['CureFit Clinic','curefitclinic','CF']].map(([n,h,l])=>`<a class="c cl" href="https://www.instagram.com/${h}/" target="_blank" rel="noopener"><span class="logo">${l}</span><span><b>${n}</b><p>@${h}</p></span></a>`).join('');
+$('q').onsubmit=e=>{e.preventDefault();open('https://wa.me/919694746592?text='+encodeURIComponent(`Hi Nitesh, I'm ${$('n').value}. I need: ${$('t').value}. ${$('m').value}`),'_blank')};
+</script></body></html>
